@@ -10,7 +10,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 |---|---|---|
 | **Domain** | `kobbin.site` | A registrar check on 13 Dec 2026 showed it **available** at US$1.98 for the first year. It has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
 | **Business email** | `hello@kobbin.site` | A working value only. It must be a real mailbox on that domain. |
-| **Founders** | none | The concept names an author (Muhammed Babalola Olawale) but no founder, so the site names no one. Send names and titles and they will appear on the home page, About (`#team`), the footer and the structured data. LinkedIn URLs and photos are optional. |
+| **Founders** | Williams Loveday, Founder & CEO | You named the founder; the title "Founder & CEO" is my default, so correct it if needed. The name appears on the home page, About (`#team`), the footer and the structured data. A LinkedIn URL, photo and short bio are optional; add them in `src/config.json`. |
 | **Company LinkedIn** | none | Not checked for the new name. Possible URLs are `linkedin.com/company/kobbin` or `kobbin-ng`. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 
