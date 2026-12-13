@@ -1,4 +1,4 @@
-// Build the static Kobobin site into ./dist
+// Build the static Kobbin site into ./dist
 // Usage: node build.mjs
 import fs from 'node:fs';
 import path from 'node:path';

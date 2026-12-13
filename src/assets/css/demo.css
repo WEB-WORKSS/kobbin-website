@@ -1,4 +1,4 @@
-/* Kobobin demo */
+/* Kobbin demo */
 .demo-hero { border-bottom: 0; padding-bottom: 24px; }
 .demo-section { padding: 8px 0 64px; }
 .demo-note { display: flex; gap: 12px; align-items: flex-start; padding: 14px 18px; border-radius: var(--r); background: var(--bin-deep); color: #dbe3fb; font-size: .92rem; margin-bottom: 20px; }

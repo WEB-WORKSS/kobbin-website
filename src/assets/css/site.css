@@ -1,4 +1,4 @@
-/* Kobobin design system
+/* Kobbin design system
    Cobalt "bin" blue and a bright lime "kobo" accent on cool paper. A wide,
    heavy grotesque for headlines, a friendly sans for UI, and a monospace for
    every naira figure and machine reading. A coin-dot grid is the recurring
@@ -462,7 +462,7 @@ td.num, th.num { text-align: right; }
 .checklist.q li::before { content: "?"; color: var(--warn); }
 .mock p > svg, .small > svg { display: inline-block; vertical-align: -3px; width: 1em; height: 1em; }
 
-/* Kobobin machine visuals */
+/* Kobbin machine visuals */
 .screen { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 2px 12px; padding: 14px 16px; border-radius: 14px; background: var(--bin-deep); background-image: var(--dots); color: #dbe3fb; }
 .screen .small { grid-column: 1 / -1; color: #a9b6dc; font-size: 12px; }
 .screen b { font: 800 1.25rem/1.15 var(--font-display); font-stretch: 108%; color: #fff; }

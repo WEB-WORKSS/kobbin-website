@@ -1,11 +1,11 @@
-// Kobobin demo model. Shared by the site build (for the product visuals) and the
+// Kobbin demo model. Shared by the site build (for the product visuals) and the
 // in-browser demo. EVERYTHING here is fictional sample data: the machines, their
 // locations, the brands, the payout rates, the limits and the counts. No camera
 // or AI runs in the demo: each sample item's recognition result is pre-set.
 
 export const AS_AT = '2026-12-01';
 
-// Sample payout rates in naira per accepted item. Kobobin's real rates are not set.
+// Sample payout rates in naira per accepted item. Kobbin's real rates are not set.
 export const RATES = { clear: 5, colour: 3, can: 8 };
 // Sample average weights in grams, used to estimate collection weight.
 export const GRAMS = { clear: 21, colour: 24, can: 15 };

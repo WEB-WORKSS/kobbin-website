@@ -1,4 +1,4 @@
-// Shared layout, icons and product visuals for the Kobobin site build.
+// Shared layout, icons and product visuals for the Kobbin site build.
 import { session, split, fleet, runPlan, sponsorCounts, itemById, brandById, ITEMS, BINS, RATES, GRAMS, METHODS, MONTHS, DAILY_LIMIT, FULL_AT, DEMO_MACHINE, MACHINES, naira, kg, fmtMonth } from './assets/js/model.js';
 
 export const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -52,7 +52,7 @@ export const icon = (n, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24" fi
 export function logoMark(size = 32) {
   return `<svg width="${size}" height="${size}" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9" fill="#0b1a4a"/><path d="M9.2 14h13.6l-1.5 10.4a2 2 0 0 1-2 1.7h-6.6a2 2 0 0 1-2-1.7z" fill="#fff"/><rect x="7.6" y="11.4" width="16.8" height="2.6" rx="1.3" fill="#fff"/><path d="M13 18.5v4.5M16 18.5v4.5M19 18.5v4.5" stroke="#1c47d6" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="6.4" r="3.3" fill="#b7e335"/></svg>`;
 }
-const wordmark = '<span class="wordmark">Kobo<b>bin</b></span>';
+const wordmark = '<span class="wordmark">Kob<b>bin</b></span>';
 
 /* ---------------- Badges & chips ---------------- */
 const B = { now: ['badge-now', 'Available now'], dev: ['badge-dev', 'In development'], roadmap: ['badge-roadmap', 'Roadmap'], proposed: ['badge-proposed', 'Proposed'], sample: ['badge-sample', 'Sample data'] };
@@ -135,7 +135,7 @@ export function layout(c, p) {
     ...(c.legalName ? { legalName: c.legalName } : {}),
     url: site + '/', logo: site + '/assets/img/logo-mark.svg', email: c.email, foundingDate: String(c.foundedYear),
     slogan: 'Drop your bottles. Earn your kobo.',
-    description: 'Kobobin is building smart recycling machines for Nigeria that recognise each plastic bottle and can, sort it, and pay the person who dropped it, with fill-level alerts for collection and collection reports for sponsoring brands.',
+    description: 'Kobbin is building smart recycling machines for Nigeria that recognise each plastic bottle and can, sort it, and pay the person who dropped it, with fill-level alerts for collection and collection reports for sponsoring brands.',
     ...(c.founders.length ? { founder: c.founders.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })) } : {}),
     ...(c.address ? { address: c.address } : {}),
     ...(c.companyLinkedin ? { sameAs: [c.companyLinkedin] } : {}),
@@ -237,7 +237,7 @@ export function payoutVisual() {
   const s = session(HERO_DROP);
   return mock('Instant payout', `Sample payout of ${naira(s.amount)} with four options: wallet, bank account, airtime or a printed receipt.`,
     `<ul class="methods">${METHODS.map((m, i) => `<li class="${i === 0 ? 'on' : ''}">${icon({ wallet: 'wallet', bank: 'bank', airtime: 'phone', receipt: 'receipt' }[m.id])}<span><b>${esc(m.label)}</b>${esc(m.note)}</span></li>`).join('')}</ul>
-    <div class="receipt"><span>KOBOBIN · ${M0.id}</span><span>${s.accepted.length} items</span><b class="num">${naira(s.amount)}</b><span>Code KB-7Q4M-2261</span></div>
+    <div class="receipt"><span>KOBBIN · ${M0.id}</span><span>${s.accepted.length} items</span><b class="num">${naira(s.amount)}</b><span>Code KB-7Q4M-2261</span></div>
     <p class="small muted" style="margin:10px 0 0">Sample only: no payment partner is connected and no money moves.</p>`);
 }
 

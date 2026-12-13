@@ -1,4 +1,4 @@
-# Kobobin website
+# Kobbin website
 
 A static multi-page site, plus an in-browser demo that runs on fictional machines, fictional brands and sample payout rates. There is no framework and there are no dependencies. The build needs Node 18 or later.
 

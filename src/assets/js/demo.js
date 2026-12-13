@@ -1,7 +1,7 @@
-// Kobobin in-browser demo. SAMPLE DATA ONLY. No camera, no AI, no payments, no network calls.
+// Kobbin in-browser demo. SAMPLE DATA ONLY. No camera, no AI, no payments, no network calls.
 import { session, split, fleet, runPlan, sponsorCounts, itemById, brandById, ITEMS, BINS, BRANDS, RATES, METHODS, MONTHS, DAILY_LIMIT, FULL_AT, DEMO_MACHINE, AS_AT, naira, kg, fmtDate, fmtMonth } from './model.js';
 
-const KEY = 'kobobin-demo-v1';
+const KEY = 'kobbin-demo-v1';
 const app = document.getElementById('demo-app');
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const KIND = { clear: 'Clear PET', colour: 'Coloured PET', can: 'Can' };
@@ -83,10 +83,10 @@ function viewMachine(F) {
     </div>
   </div>
   ${S.payouts.length ? `<div class="card"><h2 class="demo-h">Payouts in this demo</h2><div class="scroll"><table class="dtable"><caption class="sr-only">Sample payouts made in this demo</caption><thead><tr><th scope="col">Ref</th><th scope="col">Items</th><th scope="col">Paid to</th><th scope="col" class="num">Paid now</th><th scope="col" class="num">Held for a check</th></tr></thead><tbody>${S.payouts.slice().reverse().map((p) => `<tr><td class="mono">${esc(p.code)}</td><td>${p.items}</td><td>${esc(METHODS.find((x) => x.id === p.method).label)}</td><td class="num">${naira(p.now)}</td><td class="num">${p.held ? naira(p.held) : '–'}</td></tr>`).join('')}</tbody></table></div>${S.payouts[S.payouts.length - 1].method === 'receipt' ? receipt(S.payouts[S.payouts.length - 1]) : ''}<p class="small muted mb-0">Sample only: no payment partner is connected and no money moves. Receipt codes have no value.</p></div>` : ''}
-  <p class="small muted">Sample payout rates: ${naira(RATES.clear)} per clear PET bottle, ${naira(RATES.colour)} per coloured PET bottle, ${naira(RATES.can)} per can. ${esc('Kobobin')}'s real rates are not set.</p>`;
+  <p class="small muted">Sample payout rates: ${naira(RATES.clear)} per clear PET bottle, ${naira(RATES.colour)} per coloured PET bottle, ${naira(RATES.can)} per can. ${esc('Kobbin')}'s real rates are not set.</p>`;
 }
 
-const receipt = (p) => `<div class="receipt" style="max-width:280px;margin:14px 0"><span>KOBOBIN · ${esc(DEMO_MACHINE)}</span><span>${p.items} items · ${fmtDate(AS_AT)}</span><b class="num">${naira(p.now)}</b><span>Code ${esc(p.code)}</span><span>Sample receipt · no value</span></div>`;
+const receipt = (p) => `<div class="receipt" style="max-width:280px;margin:14px 0"><span>KOBBIN · ${esc(DEMO_MACHINE)}</span><span>${p.items} items · ${fmtDate(AS_AT)}</span><b class="num">${naira(p.now)}</b><span>Code ${esc(p.code)}</span><span>Sample receipt · no value</span></div>`;
 
 /* ---------------- Machines & collection ---------------- */
 function viewMachines(F) {

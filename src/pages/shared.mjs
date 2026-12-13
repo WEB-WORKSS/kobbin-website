@@ -1,6 +1,6 @@
 // Published figures used on the site, each checked against the linked page on
 // 2026-12-13. They describe plastic waste and recycling in Nigeria, not
-// Kobobin's results.
+// Kobbin's results.
 export const STATS = [
   {
     figure: '4.7m tons',
@@ -29,4 +29,4 @@ export const GROWTH = {
   url: 'https://www.technoserve.org/blog/waste-management-solutions-nigeria-plastics/'
 };
 
-export const SOURCE_NOTE = 'These figures describe plastic waste and recycling in Nigeria. They are not results achieved by Kobobin.';
+export const SOURCE_NOTE = 'These figures describe plastic waste and recycling in Nigeria. They are not results achieved by Kobbin.';

@@ -1,6 +1,6 @@
-# Kobobin website: handoff
+# Kobbin website: handoff
 
-This site was built from *Kobobin: Business concept* (13 Dec 2026). The items below each need a real fact, a decision or a check before the site goes live or before you apply to AWS Activate.
+This site was built from *Kobobin: Business concept* (13 Dec 2026). The company was then renamed **Kobbin** at your request, so the site uses Kobbin throughout. The concept's name, domain and LinkedIn checks were for "Kobobin", so the checks below for Kobbin are new or still to do. A trademark search for "Kobbin" has not been done. The items below each need a real fact, a decision or a check before the site goes live or before you apply to AWS Activate.
 
 ## 1. Must confirm before publishing
 
@@ -8,10 +8,10 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 | Item | Current value | Why it matters |
 |---|---|---|
-| **Domain** | `kobobin.site` | A registrar check on 13 Dec 2026 showed it **available** at US$1.98 for the first year. It has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
-| **Business email** | `hello@kobobin.site` | A working value only. It must be a real mailbox on that domain. |
+| **Domain** | `kobbin.site` | A registrar check on 13 Dec 2026 showed it **available** at US$1.98 for the first year. It has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
+| **Business email** | `hello@kobbin.site` | A working value only. It must be a real mailbox on that domain. |
 | **Founders** | none | The concept names an author (Muhammed Babalola Olawale) but no founder, so the site names no one. Send names and titles and they will appear on the home page, About (`#team`), the footer and the structured data. LinkedIn URLs and photos are optional. |
-| **Company LinkedIn** | none | The concept could not verify `linkedin.com/company/kobobin`; the suggested alternative is `kobobin-ng`. Add the URL once the page exists. |
+| **Company LinkedIn** | none | Not checked for the new name. Possible URLs are `linkedin.com/company/kobbin` or `kobbin-ng`. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 
 ## 2. Decisions and checks
@@ -42,7 +42,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
   The Technology page also lists open questions. One is where recognition runs when a machine is offline. Another is that Custom Labels is billed while a model is running. Make your Activate application match this list, or tell me what to change.
 - **Commitments not in the concept.** These are labelled on the site as design commitments. Confirm you are happy to stand behind them:
   - the camera looks only into the intake chamber, not at people
-  - Kobobin won't hold users' money itself
+  - Kobbin won't hold users' money itself
   - sponsors and hosts see totals, never individual users
   - unreadable brands are counted as unbranded
 - **Sachet-water bags** are shown as *Roadmap* everywhere, matching the concept's "later". The demo machine returns them with that reason.
@@ -77,7 +77,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 Every page and all the metadata read from `config.json`. These facts are the same everywhere:
 
-- Kobobin · www.kobobin.site · hello@kobobin.site
+- Kobbin · www.kobbin.site · hello@kobbin.site
 - founded 2026 · product in development · no machines installed · first market Nigeria
 - AWS services proposed only · prices and payout rates not set
 
